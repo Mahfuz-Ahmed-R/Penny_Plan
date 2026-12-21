@@ -1,0 +1,27 @@
+# Penny Plan
+
+> Simple savings challenge charts, printable budget trackers, and beginner money plans.
+
+Penny Plan publishes printable savings trackers, no-spend challenge guides, and beginner budgeting examples.
+
+## Categories
+- Budgeting Tips for Beginners: /category/budgeting-tips-for-beginners
+- Savings Challenge Ideas: /category/savings-challenge-ideas
+- Printable Budget Trackers: /category/printable-budget-trackers
+- No Spend Challenge Ideas: /category/no-spend-challenge-ideas
+- Simple Money Saving Tips: /category/simple-money-saving-tips
+
+## Articles
+- No-Spend Challenge Tracker (30-Day Printable + Rules): /blog/no-spend-challenge-tracker-30-day-printable-rules
+- 52-Week Savings Challenge Chart ($1,378 Total): /blog/52-week-savings-challenge-chart-1-378-total
+- Zero-Based Monthly Budget Template for Beginners: /blog/zero-based-monthly-budget-template-for-beginners
+- Biweekly Paycheck Budget Planner: /blog/biweekly-paycheck-budget-planner
+- $500 Mini Emergency Fund Tracker: /blog/500-mini-emergency-fund-tracker
+- Grocery Budget Tracker: Cut Waste Without Extreme Coupons: /blog/grocery-budget-tracker-cut-waste-without-extreme-coupons
+- Subscription Audit Checklist (Cancel Forgotten Charges): /blog/subscription-audit-checklist-cancel-forgotten-charges
+- 100-Envelope Savings Challenge Explained ($5,050 Math): /blog/100-envelope-savings-challenge-explained-5-050-math
+- Debt Snowball Worksheet Printable: /blog/debt-snowball-worksheet-printable
+- Cash Envelope Categories List for Beginners: /blog/cash-envelope-categories-list-for-beginners
+- Weekly Expense Log Printable: /blog/weekly-expense-log-printable
+- No-Spend Weekend Ideas That Feel Restful: /blog/no-spend-weekend-ideas-that-feel-restful
+- Sinking Funds Tracker for Holidays & Birthdays: /blog/sinking-funds-tracker-for-holidays-birthdays
