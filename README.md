@@ -8,7 +8,7 @@ Simple savings challenge charts, printable budget trackers, and beginner money p
 ## Environment Variables
 
 Copy `.env.example` to `.env.local` and fill in:
-- `NEXT_PUBLIC_SITE_URL`: Live canonical URL (e.g. `https://penny-plan.vercel.app`)
+- `NEXT_PUBLIC_SITE_URL`: Live canonical URL (e.g. `https://penny-plan.pages.dev`)
 - `NEXT_PUBLIC_GA_MEASUREMENT_ID`: Google Analytics 4 Measurement ID (`G-...`)
 - `NEXT_PUBLIC_PINTEREST_CLAIM`: Pinterest `p:domain_verify` content string
 - `NEXT_PUBLIC_GSC_VERIFICATION`: Google Search Console verification meta content
