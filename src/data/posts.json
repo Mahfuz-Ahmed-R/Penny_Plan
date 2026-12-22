@@ -112,12 +112,12 @@
     "calculatorType": "savings-challenge",
     "printableTitle": "No-Spend Challenge Tracker (30-Day Printable + Rules) — Printable Tracker",
     "printableRows": [
-      "Month / Week 1 Target: $______  | Saved: [ ]",
-      "Month / Week 2 Target: $______  | Saved: [ ]",
-      "Month / Week 3 Target: $______  | Saved: [ ]",
-      "Month / Week 4 Target: $______  | Saved: [ ]",
-      "Essential Bills Covered First: [ ]",
-      "Total Saved This Cycle: $______"
+      "Days 1-7 kept: [ ]  Slip noted, restart next day: [ ]",
+      "Days 8-14 kept: [ ]  Wishlist parked: [ ]",
+      "Days 15-21 kept: [ ]  Essentials only checked: [ ]",
+      "Days 22-30 kept: [ ]  Total not spent: $______",
+      "Biggest temptation avoided: ____________",
+      "Move kept money to savings: $______  Date: ______"
     ],
     "faqs": [
       {
@@ -257,12 +257,12 @@
     "calculatorType": "savings-challenge",
     "printableTitle": "52-Week Savings Challenge Chart ($1,378 Total) — Printable Tracker",
     "printableRows": [
-      "Month / Week 1 Target: $______  | Saved: [ ]",
-      "Month / Week 2 Target: $______  | Saved: [ ]",
-      "Month / Week 3 Target: $______  | Saved: [ ]",
-      "Month / Week 4 Target: $______  | Saved: [ ]",
-      "Essential Bills Covered First: [ ]",
-      "Total Saved This Cycle: $______"
+      "Weeks 1-13 done: [ ]  Subtotal $91",
+      "Weeks 14-26 done: [ ]  Subtotal $260",
+      "Weeks 27-39 done: [ ]  Subtotal $429",
+      "Weeks 40-52 done: [ ]  Subtotal $598",
+      "Catch-up weeks used: ______",
+      "Final total saved: $______  (full chart = $1,378)"
     ],
     "faqs": [
       {
@@ -422,12 +422,12 @@
     "calculatorType": "paycheck",
     "printableTitle": "Zero-Based Monthly Budget Template for Beginners — Printable Tracker",
     "printableRows": [
-      "Month / Week 1 Target: $______  | Saved: [ ]",
-      "Month / Week 2 Target: $______  | Saved: [ ]",
-      "Month / Week 3 Target: $______  | Saved: [ ]",
-      "Month / Week 4 Target: $______  | Saved: [ ]",
-      "Essential Bills Covered First: [ ]",
-      "Total Saved This Cycle: $______"
+      "Income this month: $______",
+      "Rent + utilities: $______",
+      "Groceries + transport: $______",
+      "Bills + debt minimums: $______",
+      "Savings + fun + buffer: $______",
+      "Income minus plan = $0 checked: [ ]"
     ],
     "faqs": [
       {
@@ -586,12 +586,12 @@
     "calculatorType": "paycheck",
     "printableTitle": "Biweekly Paycheck Budget Planner — Printable Tracker",
     "printableRows": [
-      "Month / Week 1 Target: $______  | Saved: [ ]",
-      "Month / Week 2 Target: $______  | Saved: [ ]",
-      "Month / Week 3 Target: $______  | Saved: [ ]",
-      "Month / Week 4 Target: $______  | Saved: [ ]",
-      "Essential Bills Covered First: [ ]",
-      "Total Saved This Cycle: $______"
+      "Paycheck amount + date: $______  ______",
+      "Half of rent set aside: $______",
+      "Groceries for 2 weeks: $______",
+      "Bills due before next check: $______",
+      "Savings moved on payday: $______",
+      "Left unassigned: $______  (aim $0)"
     ],
     "faqs": [
       {
@@ -730,12 +730,12 @@
     "calculatorType": "emergency-fund",
     "printableTitle": "$500 Mini Emergency Fund Tracker — Printable Tracker",
     "printableRows": [
-      "Month / Week 1 Target: $______  | Saved: [ ]",
-      "Month / Week 2 Target: $______  | Saved: [ ]",
-      "Month / Week 3 Target: $______  | Saved: [ ]",
-      "Month / Week 4 Target: $______  | Saved: [ ]",
-      "Essential Bills Covered First: [ ]",
-      "Total Saved This Cycle: $______"
+      "Milestones 1-4 ($100): [ ]",
+      "Milestones 5-8 ($200): [ ]",
+      "Milestones 9-12 ($300): [ ]",
+      "Milestones 13-16 ($400): [ ]",
+      "Milestones 17-20 ($500): [ ]",
+      "Kept in separate savings account: [ ]"
     ],
     "faqs": [
       {
@@ -884,12 +884,12 @@
     "calculatorType": "paycheck",
     "printableTitle": "Grocery Budget Tracker: Cut Waste Without Extreme Coupons — Printable Tracker",
     "printableRows": [
-      "Month / Week 1 Target: $______  | Saved: [ ]",
-      "Month / Week 2 Target: $______  | Saved: [ ]",
-      "Month / Week 3 Target: $______  | Saved: [ ]",
-      "Month / Week 4 Target: $______  | Saved: [ ]",
-      "Essential Bills Covered First: [ ]",
-      "Total Saved This Cycle: $______"
+      "Weekly grocery budget: $______",
+      "List written before shopping: [ ]",
+      "Spent this week: $______",
+      "Food thrown away: ____________",
+      "One waste cut for next week: ____________",
+      "Under / over budget: $______"
     ],
     "faqs": [
       {
@@ -1033,12 +1033,12 @@
     "calculatorType": "paycheck",
     "printableTitle": "Subscription Audit Checklist (Cancel Forgotten Charges) — Printable Tracker",
     "printableRows": [
-      "Month / Week 1 Target: $______  | Saved: [ ]",
-      "Month / Week 2 Target: $______  | Saved: [ ]",
-      "Month / Week 3 Target: $______  | Saved: [ ]",
-      "Month / Week 4 Target: $______  | Saved: [ ]",
-      "Essential Bills Covered First: [ ]",
-      "Total Saved This Cycle: $______"
+      "Subscription 1: ____________  $______/mo  Keep / Cancel",
+      "Subscription 2: ____________  $______/mo  Keep / Cancel",
+      "Subscription 3: ____________  $______/mo  Keep / Cancel",
+      "Subscription 4: ____________  $______/mo  Keep / Cancel",
+      "Total cancelled per month: $______",
+      "Renewal reminders set: [ ]"
     ],
     "faqs": [
       {
@@ -1177,12 +1177,12 @@
     "calculatorType": "savings-challenge",
     "printableTitle": "100-Envelope Savings Challenge Explained ($5,050 Math) — Printable Tracker",
     "printableRows": [
-      "Month / Week 1 Target: $______  | Saved: [ ]",
-      "Month / Week 2 Target: $______  | Saved: [ ]",
-      "Month / Week 3 Target: $______  | Saved: [ ]",
-      "Month / Week 4 Target: $______  | Saved: [ ]",
-      "Essential Bills Covered First: [ ]",
-      "Total Saved This Cycle: $______"
+      "Envelopes 1-25 filled: [ ]  ($325)",
+      "Envelopes 26-50 filled: [ ]  (running $1,275)",
+      "Envelopes 51-75 filled: [ ]  (running $2,850)",
+      "Envelopes 76-100 filled: [ ]  (running $5,050)",
+      "Pace: ______ envelopes per week",
+      "Cash moved to savings account: [ ]"
     ],
     "faqs": [
       {
@@ -1321,12 +1321,12 @@
     "calculatorType": "debt-payoff",
     "printableTitle": "Debt Snowball Worksheet Printable — Printable Tracker",
     "printableRows": [
-      "Month / Week 1 Target: $______  | Saved: [ ]",
-      "Month / Week 2 Target: $______  | Saved: [ ]",
-      "Month / Week 3 Target: $______  | Saved: [ ]",
-      "Month / Week 4 Target: $______  | Saved: [ ]",
-      "Essential Bills Covered First: [ ]",
-      "Total Saved This Cycle: $______"
+      "Smallest debt: ____________  Balance $______  Minimum $______",
+      "Next debt: ____________  Balance $______  Minimum $______",
+      "Next debt: ____________  Balance $______  Minimum $______",
+      "Largest debt: ____________  Balance $______  Minimum $______",
+      "Extra payment to smallest: $______",
+      "First debt cleared date: ______"
     ],
     "faqs": [
       {
@@ -1475,12 +1475,12 @@
     "calculatorType": "paycheck",
     "printableTitle": "Cash Envelope Categories List for Beginners — Printable Tracker",
     "printableRows": [
-      "Month / Week 1 Target: $______  | Saved: [ ]",
-      "Month / Week 2 Target: $______  | Saved: [ ]",
-      "Month / Week 3 Target: $______  | Saved: [ ]",
-      "Month / Week 4 Target: $______  | Saved: [ ]",
-      "Essential Bills Covered First: [ ]",
-      "Total Saved This Cycle: $______"
+      "Groceries envelope: $______",
+      "Eating out envelope: $______",
+      "Transport envelope: $______",
+      "Household envelope: $______",
+      "Fun envelope: $______",
+      "Refill day each week: ____________"
     ],
     "faqs": [
       {
@@ -1634,12 +1634,12 @@
     "calculatorType": "paycheck",
     "printableTitle": "Weekly Expense Log Printable — Printable Tracker",
     "printableRows": [
-      "Month / Week 1 Target: $______  | Saved: [ ]",
-      "Month / Week 2 Target: $______  | Saved: [ ]",
-      "Month / Week 3 Target: $______  | Saved: [ ]",
-      "Month / Week 4 Target: $______  | Saved: [ ]",
-      "Essential Bills Covered First: [ ]",
-      "Total Saved This Cycle: $______"
+      "Monday spent: $______  Biggest item: ____________",
+      "Tuesday-Wednesday spent: $______",
+      "Thursday-Friday spent: $______",
+      "Saturday-Sunday spent: $______",
+      "Week total: $______",
+      "One change for next week: ____________"
     ],
     "faqs": [
       {
@@ -1789,12 +1789,12 @@
     "calculatorType": "savings-challenge",
     "printableTitle": "No-Spend Weekend Ideas That Feel Restful — Printable Tracker",
     "printableRows": [
-      "Month / Week 1 Target: $______  | Saved: [ ]",
-      "Month / Week 2 Target: $______  | Saved: [ ]",
-      "Month / Week 3 Target: $______  | Saved: [ ]",
-      "Month / Week 4 Target: $______  | Saved: [ ]",
-      "Essential Bills Covered First: [ ]",
-      "Total Saved This Cycle: $______"
+      "Free plan Saturday: ____________",
+      "Free plan Sunday: ____________",
+      "Meals from home: [ ]",
+      "Walk / library / friend swap: [ ]",
+      "Money kept this weekend: $______",
+      "Best moment: ____________"
     ],
     "faqs": [
       {
@@ -1934,12 +1934,12 @@
     "calculatorType": "savings-challenge",
     "printableTitle": "Sinking Funds Tracker for Holidays & Birthdays — Printable Tracker",
     "printableRows": [
-      "Month / Week 1 Target: $______  | Saved: [ ]",
-      "Month / Week 2 Target: $______  | Saved: [ ]",
-      "Month / Week 3 Target: $______  | Saved: [ ]",
-      "Month / Week 4 Target: $______  | Saved: [ ]",
-      "Essential Bills Covered First: [ ]",
-      "Total Saved This Cycle: $______"
+      "Holidays fund: $______/mo  Goal $______  Date ______",
+      "Birthdays fund: $______/mo  Goal $______  Date ______",
+      "Car repairs fund: $______/mo  Goal $______",
+      "Home fixes fund: $______/mo  Goal $______",
+      "Total monthly sinking funds: $______",
+      "Next payout date: ______"
     ],
     "faqs": [
       {

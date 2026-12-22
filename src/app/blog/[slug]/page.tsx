@@ -190,10 +190,7 @@ export default async function ArticlePage({ params }: Props) {
           </nav>
         )}
 
-        {post.sections.map((sec, idx) => {
-          const breakPost =
-            idx === 0 ? related[0] : idx === 2 ? related[1] : undefined;
-          return (
+        {post.sections.map((sec, idx) => (
             <div key={idx}>
               <section id={`sec-${idx}`} className="article-section">
                 <h2>{sec.heading}</h2>
@@ -208,29 +205,38 @@ export default async function ArticlePage({ params }: Props) {
                   </ul>
                 )}
               </section>
-              {breakPost && (
+              {idx === 1 && (
                 <figure className="article-break">
-                  <Link href={`/${SITE_CONFIG.postRoute}/${breakPost.slug}`}>
-                    <Image
-                      src={breakPost.image}
-                      alt={breakPost.imageAlt}
-                      width={1200}
-                      height={800}
-                      className="article-break-img"
-                    />
-                  </Link>
+                  <Image
+                    src={`/images/${post.slug}-middle.webp`}
+                    alt={`${post.title} — detail view of the editorial cover image`}
+                    width={1200}
+                    height={800}
+                    className="article-break-img"
+                  />
                   <figcaption>
-                    Keep going:{" "}
-                    <Link href={`/${SITE_CONFIG.postRoute}/${breakPost.slug}`}>
-                      {breakPost.title}
-                    </Link>{" "}
-                    — the next tracker readers pair with this guide.
+                    Detail from the {post.title} cover. Editorial illustration,
+                    not a screenshot of a real account or result.
+                  </figcaption>
+                </figure>
+              )}
+              {idx === post.sections.length - 1 && (
+                <figure className="article-break">
+                  <Image
+                    src={`/images/${post.slug}-end.webp`}
+                    alt={`${post.title} collage with related Penny Plan tracker covers`}
+                    width={1200}
+                    height={800}
+                    className="article-break-img"
+                  />
+                  <figcaption>
+                    {post.title} with related Penny Plan trackers. Editorial
+                    cover collage, not a photograph of a real result.
                   </figcaption>
                 </figure>
               )}
             </div>
-          );
-        })}
+          ))}
 
         {post.faqs.length > 0 && (
           <section className="tool-box" id="faq">
