@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getAllPosts, type Post } from "@/lib/posts";
 import { websiteJsonLd } from "@/lib/ld";
 import { SITE_CONFIG } from "@/lib/site-config";
+import { CountUp, HeroSlideshow, StatText, type SlideItem } from "@/components/MotionPrimitives";
 
 function formatBadge(post: Post): string {
   const parts: string[] = [];
@@ -67,6 +68,14 @@ export default function HomePage() {
     { value: String(calculatorCount), label: "browser calculators" },
   ];
 
+  const slides: SlideItem[] = (collage.length ? collage : posts.slice(0, 4)).map((post) => ({
+    src: post.image,
+    alt: post.imageAlt,
+    caption: `${post.title} · ${post.readTime}`,
+    href: `/${SITE_CONFIG.postRoute}/${post.slug}`,
+  }));
+  const marqueeText = posts.map((p) => p.title.toUpperCase()).join("  ·  ") + "  ·  ";
+
   const method = [
     {
       title: "See the real numbers",
@@ -97,14 +106,16 @@ export default function HomePage() {
         <div className="wrap">
           <div className="hero-grid">
             <div>
-              <p className="kicker">{SITE_CONFIG.niche}</p>
-              <h1>Budgeting you can actually see, tick off, and finish.</h1>
-              <p className="lede hero-lede">
+              <p className="kicker fade-up" style={{ animationDelay: "0.05s" }}>
+                {SITE_CONFIG.niche} · <CountUp target={posts.length} /> guides
+              </p>
+              <h1 className="fade-up" style={{ animationDelay: "0.12s" }}>Budgeting you can actually see, tick off, and finish.</h1>
+              <p className="lede hero-lede fade-up" style={{ animationDelay: "0.2s" }}>
                 Printable savings charts with verified totals, a 30-day no-spend
                 tracker with clear rules, and beginner budget templates with
                 worked dollar examples — every number on this site adds up.
               </p>
-              <form action={`/${SITE_CONFIG.postRoute}`} method="get" className="search-row" role="search">
+              <form action={`/${SITE_CONFIG.postRoute}`} method="get" className="search-row fade-up" style={{ animationDelay: "0.26s" }} role="search">
                 <input
                   type="search"
                   name="q"
@@ -113,46 +124,35 @@ export default function HomePage() {
                 />
                 <button type="submit" className="btn-primary">Search</button>
               </form>
-              <div className="hero-ctas">
+              <div className="hero-ctas fade-up" style={{ animationDelay: "0.32s" }}>
                 <Link href={`/${SITE_CONFIG.postRoute}/${featuredTracker.slug}`} className="btn-primary">
                   Start the $1,378 challenge
                 </Link>
                 <Link href={`/${SITE_CONFIG.postRoute}`} className="btn-secondary">
-                  Browse all {posts.length} guides
+                  Browse all <CountUp target={posts.length} /> guides
                 </Link>
               </div>
-              <dl className="stat-strip" aria-label="Penny Plan at a glance">
+              <dl className="stat-strip fade-up" style={{ animationDelay: "0.38s" }} aria-label="Penny Plan at a glance">
                 {stats.map((s) => (
                   <div key={s.label} className="stat-item">
                     <dt>{s.label}</dt>
-                    <dd>{s.value}</dd>
+                    <dd><StatText value={s.value} /></dd>
                   </div>
                 ))}
               </dl>
             </div>
 
-            <div className="hero-collage" aria-label="Featured Penny Plan trackers">
-              {collage.map((post, i) => (
-                <Link
-                  key={post.slug}
-                  href={`/${SITE_CONFIG.postRoute}/${post.slug}`}
-                  className={`collage-tile collage-tile-${i + 1}`}
-                >
-                  <Image
-                    src={post.image}
-                    alt={post.imageAlt}
-                    width={800}
-                    height={600}
-                    priority={i === 0}
-                    className="collage-img"
-                  />
-                  <span className="collage-caption">{post.title}</span>
-                </Link>
-              ))}
-            </div>
+            <HeroSlideshow slides={slides} ariaLabel="Featured Penny Plan trackers" />
           </div>
         </div>
       </section>
+
+      <div className="marquee" aria-hidden="true">
+        <div className="marquee-track">
+          <span>{marqueeText}</span>
+          <span>{marqueeText}</span>
+        </div>
+      </div>
 
       <section className="section">
         <div className="wrap">
@@ -198,7 +198,15 @@ export default function HomePage() {
             {SITE_CONFIG.categories.map((cat) => {
               const inCat = posts.filter((p) => p.categorySlug === cat.slug);
               const cover = inCat[0];
-              return (
+              const slides: SlideItem[] = (collage.length ? collage : posts.slice(0, 4)).map((post) => ({
+    src: post.image,
+    alt: post.imageAlt,
+    caption: `${post.title} · ${post.readTime}`,
+    href: `/${SITE_CONFIG.postRoute}/${post.slug}`,
+  }));
+  const marqueeText = posts.map((p) => p.title.toUpperCase()).join("  ·  ") + "  ·  ";
+
+  return (
                 <Link key={cat.slug} href={`/category/${cat.slug}`} className="cat-tile cat-tile-img">
                   {cover && (
                     <Image

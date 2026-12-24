@@ -1,4 +1,4 @@
-# Penny Plan
+﻿# Penny Plan
 
 > Simple savings challenge charts, printable budget trackers, and beginner money plans.
 
@@ -25,3 +25,8 @@ Penny Plan publishes printable savings trackers, no-spend challenge guides, and 
 - Weekly Expense Log Printable: /blog/weekly-expense-log-printable
 - No-Spend Weekend Ideas That Feel Restful: /blog/no-spend-weekend-ideas-that-feel-restful
 - Sinking Funds Tracker for Holidays & Birthdays: /blog/sinking-funds-tracker-for-holidays-birthdays
+
+## Sitemap & Feed
+- [XML Sitemap](https://penny-plan.pages.dev/sitemap.xml)
+- [RSS Feed](https://penny-plan.pages.dev/feed.xml)
+
